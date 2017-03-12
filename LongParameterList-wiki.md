@@ -23,6 +23,8 @@ GetReservations(DateRange);
 ```  
 * Replace Parameter with Method - 以函式取代參數：移除參數改呼叫函式。  
 
+建議：應不超過三個參數（Less than 3 parameters）  
+
 ***
 
 ## 範例程式碼：  
