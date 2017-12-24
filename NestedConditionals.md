@@ -112,7 +112,7 @@ if (b && (a || c))
 // 修改後 - Simplify true/false
 isCheck = (b && (a || c));
 ```
-- **Decompose Conditional 分解條件式**
+- **Decompose Conditional 分解條件式**：  
 將 if、then、else 三個段落中的程式分別提煉出獨立函式，函式給予有意義能代表該段落程式碼之命名。  
 ```c#
 // 修改前
